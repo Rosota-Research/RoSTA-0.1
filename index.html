@@ -42,7 +42,7 @@ footer{margin-top:96px;border-top:1px solid #ddd;padding:28px 0 56px;font-size:1
 </style></head><body>
 <header class="hero"><img class="bg" src="media/hero.jpg" alt="The simulated robot arms and the needle above the wound">
 <div><h1>RoSTA-0.1: Embodying an AI Agent in a Surgical Robot</h1><p class="s">Needle Driving in Simulated Suturing Without Task Training</p>
-<p class="b" style="margin:0"><!--ARXIV--><span>arXiv (coming)</span><!--/ARXIV--><a href="#video">Video</a><a href="#bib">BibTeX</a></p></div></header>
+<p class="b" style="margin:0"><!--ARXIV--><a href="https://arxiv.org/abs/2612.46256">arXiv</a><!--/ARXIV--><a href="#video">Video</a><a href="#bib">BibTeX</a></p></div></header>
 <div class="w">
 <div class="logos"><img class="r" src="media/logo_rosota.png" alt="Rosota"><img class="u" src="media/logo_snu.png" alt="Seoul National University"><img class="h" src="media/logo_snuh.png" alt="Seoul National University Hospital"></div>
 <div class="people"><p class="au"><span>Yechan Seo<sup>1,2,3</sup></span>, <span>Dongho Yee<sup>1,2,4,5</sup></span>, <span>Seong Jeong<sup>1,2,3</sup></span>, <span>Hyuk Choi<sup>1,2,3</sup></span>, <span>Kyu Eun Lee<sup>*,6,7</sup></span>, <span>Hyoun-Joong Kong<sup>*,1,3,8</sup></span></p>
@@ -66,12 +66,16 @@ footer{margin-top:96px;border-top:1px solid #ddd;padding:28px 0 56px;font-size:1
 <div class="fig small"><img src="media/evaluation.svg" alt="Needle-tip paths of eleven evaluation runs over the two wound lips"></div>
 <p class="cap">Needle-tip paths in the evaluation, one run per scene, drawn side by side over one pair of lips. Circle: start; arrow: tip leaves the far lip. Thick: all twelve steps completed; thin: not completed. Run 992127 never reached the drive and has no path.</p>
 <div class="fig"><table class="runs"><caption>All evaluation runs, in the order drawn beforehand.</caption><thead><tr><th>Scene</th><th>Steps</th><th>Clean</th><th>Violation</th><th>Decisions</th><th>Hours</th></tr></thead><tbody><tr><td>992226</td><td>8</td><td>no</td><td>thread, unsupported needle, off-site puncture</td><td>167</td><td>1.9</td></tr><tr><td>991450</td><td>12</td><td>no</td><td>thread</td><td>242</td><td>1.9</td></tr><tr><td>992127</td><td>6</td><td>no</td><td>&ndash;</td><td>400</td><td>4.0</td></tr><tr><td>992041</td><td>12</td><td>yes</td><td>&ndash;</td><td>190</td><td>1.3</td></tr><tr><td>992010</td><td>12</td><td>yes</td><td>&ndash;</td><td>245</td><td>1.9</td></tr><tr><td>993069</td><td>6</td><td>no</td><td>&ndash;</td><td>176</td><td>1.4</td></tr><tr><td>992167</td><td>12</td><td>yes</td><td>&ndash;</td><td>250</td><td>2.5</td></tr><tr><td>991216</td><td>12</td><td>yes</td><td>&ndash;</td><td>354</td><td>3.3</td></tr><tr><td>993001</td><td>12</td><td>yes</td><td>&ndash;</td><td>243</td><td>1.9</td></tr><tr><td>992149</td><td>12</td><td>yes</td><td>&ndash;</td><td>257</td><td>2.0</td></tr><tr><td>992277</td><td>12</td><td>no</td><td>thread</td><td>202</td><td>1.5</td></tr><tr><td>990823</td><td>12</td><td>no</td><td>needle&ndash;steel</td><td>186</td><td>1.5</td></tr></tbody></table></div></section><!--/RESULTS-->
-<section id="bib"><h2>BibTeX</h2><pre>@article{seo2026rosta,
+<section id="bib"><h2>BibTeX</h2><pre>@misc{seo2026rosta,
   title  = {RoSTA-0.1: Embodying an AI Agent in a Surgical Robot:
             Needle Driving in Simulated Suturing Without Task Training},
   author = {Seo, Yechan and Yee, Dongho and Jeong, Seong and Choi, Hyuk
             and Lee, Kyu Eun and Kong, Hyoun-Joong},
-  year   = {2026}
+  year   = {2026},
+  eprint = {2612.46256},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.RO},
+  url    = {https://arxiv.org/abs/2612.46256}
 }</pre></section>
 <footer>Data and code: available on reasonable request (yechan.seo@rosota.run).</footer>
 </div>
